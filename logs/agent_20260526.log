@@ -1,0 +1,14 @@
+2026-05-26 18:50:15,859 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-05-26 18:50:15,861 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我想买台电脑，有什么注意事项吗
+2026-05-26 18:50:18,444 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-05-26 18:50:18,445 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '购买电脑注意事项 选购建议'}
+2026-05-26 18:50:21,713 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-05-26 18:50:22,897 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-05-26 18:50:22,903 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 购买电脑时应根据使用需求选择合适配置，关注处理器、内存、存储和显卡等核心硬件参数；优先考虑品牌售后服务与保修政策；注意屏幕分辨率、尺寸及电池续航等影响使用体验的因素；建议对比不同渠道价格，避免盲目追求高配或低价。
+2026-05-26 20:02:40,755 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-05-26 20:02:40,756 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 联想拯救者
+2026-05-26 20:02:53,292 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-05-26 20:02:53,292 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '联想拯救者 产品介绍 选购建议 常见问题'}
+2026-05-26 20:03:00,433 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-05-26 20:03:03,188 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-05-26 20:03:03,189 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 联想拯救者是联想旗下的高性能游戏本系列，主打电竞与高负载应用场景。产品通常配备高刷新率屏幕、高性能CPU与独立显卡（如Intel Core i7/i9及NVIDIA RTX系列）、高效散热系统，并支持独显直连等技术以提升游戏帧率。选购时建议根据预算和用途选择合适配置：入门用户可选R7000或Y7000，追求高性能可考虑R9000P或Y9000P；注意区分AMD与Intel平台版本。常见问题包括高负载下风扇噪音较大、部分型号续航较短、系统预装软件较多等，建议购机后更新驱动并合理设置性能模式。
